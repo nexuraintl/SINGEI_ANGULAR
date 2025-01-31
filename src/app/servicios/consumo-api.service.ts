@@ -8,7 +8,7 @@ import { environment } from '../../environments/environment';
   providedIn: 'root'
 })
 export class ConsumoApiService {
-  private readonly apiUrl = `${environment.apiUrl}?lServicio=Singei&lTipo=service&lFuncion=obtenerDatos`;
+  private readonly apiUrl = `${environment.apiUrl}?lServicio=Singei&lTipo=service&lFuncion=obtenerTabla`;
 
   constructor(private http : HttpClient) 
   {
