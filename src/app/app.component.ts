@@ -11,9 +11,8 @@ import { routes } from './app.routes';
   imports: [
     RouterOutlet, 
     ListaTareasComponent, 
-    NavbarComponent,
     HeaderComponent,
-    RouterLink
+    RouterLink,
   ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'

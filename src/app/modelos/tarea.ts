@@ -1,4 +1,5 @@
 export interface Tarea {
-    nombre: string;
-    valor: string;
+    id: number;
+    estado: boolean;
+    data: Array<string | number | boolean | { unique: string; positiveValues: string }>;
 }
