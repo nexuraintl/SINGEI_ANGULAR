@@ -11,11 +11,14 @@ import { MatSortModule } from '@angular/material/sort';
 import { MatDialog } from '@angular/material/dialog';
 import { MatDialogModule } from '@angular/material/dialog';
 import { FormDialogComponent } from '../form-dialog/form-dialog.component';
+import { MatDividerModule} from '@angular/material/divider';
+import { MatButtonModule} from '@angular/material/button';
+
 @Component({
   selector: 'app-lista-tareas',
   standalone: true,
   imports: [
-    CommonModule, MatTableModule, MatPaginatorModule, HttpClientModule, MatSortModule, MatDialogModule,
+    CommonModule, MatTableModule, MatPaginatorModule, HttpClientModule, MatSortModule, MatDialogModule, MatDividerModule, MatButtonModule
   ],
   templateUrl: './lista-tareas.component.html',
   styleUrls: ['./lista-tareas.component.css'],
@@ -39,22 +42,20 @@ export class ListaTareasComponent implements OnInit {
       this.dataSource.data = datos;
       this.dataSource.paginator = this.paginator;
       this.dataSource.sort = this.sort;
-      console.log(this.dataSource.data);
     });
   }
 
-  successMessage: string = ''; // Nueva variable para mostrar el mensaje
-
+  successMessage: string = '';
 openCreateTableDialog() {
   const dialogRef = this.dialog.open(FormDialogComponent, {
-    width: '400px'
+    width: '700px'
   });
 
   dialogRef.afterClosed().subscribe(result => {
     if (result?.successMessage) {
-      this.successMessage = result.successMessage; // Guardar el mensaje de éxito
+      this.successMessage = result.successMessage;
     }
-    this.getListadoTareas(); // Actualizar la tabla
+    this.getListadoTareas();
   });
 }
 

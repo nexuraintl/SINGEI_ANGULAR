@@ -3,6 +3,7 @@ body {
     color: #ecf0f1;
 }
 
+
 h2{
     color: #34495e;
 }
@@ -35,3 +36,13 @@ h2{
     font-weight: bold;
     color: #e74c3c;
 }
+
+.example-button-row {
+    display: table-cell;
+    max-width: 600px;
+  }
+  
+  .example-button-row .mat-mdc-button-base {
+    margin: 8px 8px 8px 0;
+  }
+  

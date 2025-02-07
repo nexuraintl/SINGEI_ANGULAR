@@ -1,0 +1,23 @@
+<nav class="sidebar">
+    <ul class="menu-items">
+      <li class="menu-item">
+        <a routerLink="/formulas">
+          <span class="fa fa-folder-open"></span>
+          <span class="text">Reportes</span>
+        </a>
+      </li>
+
+      <li class="menu-item">
+        <a (click)="isCollapsed1 = !isCollapsed1" class="dropdown-toggle">
+          <span class="fa fa-file"></span>
+          <span class="text">Reportes</span>
+          <span class="material-icons md-48">chevron_right</span>
+        </a>
+        <ul [ngbCollapse]="isCollapsed1" class="submenu">
+          <li><a routerLink="/formula-1">Subreporte 1</a></li>
+          <li><a routerLink="/formula-2">Subreporte 2</a></li>
+        </ul>
+      </li>
+
+    </ul>
+  </nav>

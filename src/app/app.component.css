@@ -2,3 +2,24 @@
     background-color: #f3f3f3;
     color: #ecf0f1;
 }
+
+
+.layout {
+    display: flex; /* Enable flexbox for layout */
+    height: 100vh; /* Ensure full viewport height */
+}
+.header-content {
+    display: flex; /* Para alinear el título a la izquierda */
+    margin-top: 10px;
+    align-items: flex-start;
+}
+
+.header-content h1 {
+    margin: 0; /* Elimina márgenes predeterminados del h1 */
+}
+
+.main-content {
+    padding: 10px;
+    display: flex; /* Añadido para alinear el header-content y el contenido principal */
+    flex-direction: column; /* Para que el header-content esté arriba y el contenido abajo */
+}

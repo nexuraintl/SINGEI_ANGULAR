@@ -1,7 +1,4 @@
-.container {
-    display: flex;
-    height: 100vh; /* Para que ocupe toda la pantalla */
-  }
+
   
   .header {
       display: flex;
@@ -63,3 +60,5 @@
       max-width: 100px; /* Ajusta el tamaño de los iconos */
       margin-bottom: 10px;
   }
+
+  
