@@ -1,0 +1,48 @@
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+    padding-bottom: 60px; 
+}
+
+.scroll-container {
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 10px;
+}
+.button-container {
+    display: flex;
+    justify-content: flex-end; /* Alinear botones a la derecha */
+    gap: 10px; /* Espaciado entre botones */
+    padding: 15px 0; /* Espaciado superior e inferior */
+    border-top: 1px solid #ddd; /* Línea separadora opcional */
+}
+
+.save-btn, .cancel-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.cancel-btn {
+    background-color: #ebebeb;
+    color: black;
+    border: none;
+}
+
+.cancel-btn:hover {
+    background-color: #c82333;
+    color: white;
+}
+
+.save-btn {
+    background-color: #19873e;
+    color: white;
+    border: none;
+}
+
+.save-btn:hover {
+    background-color: #0c8d33;
+}

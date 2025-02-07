@@ -1,1 +1,64 @@
-<p>form-dialog works!</p>
+<div class="container">
+    <h2>Formulario Dinámico</h2>
+    <div class="form-container">
+        <form [formGroup]="form" (ngSubmit)="onSubmit()">
+            <div formArrayName="groups" class="scroll-container">
+                <div *ngFor="let group of groups.controls; let i = index" [formGroupName]="i" class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Tabla {{ i + 1 }}</h5>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Nombre de tabla</mat-label>
+                                    <input matInput type="text" formControlName="1">
+                                </mat-form-field>
+                            </div>
+                            <div class="col-md-6">
+                                <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Nombre campo</mat-label>
+                                    <input matInput type="text" formControlName="3">
+                                </mat-form-field>
+                            </div>
+                            <div class="col-md-6">
+                                <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Tipo Campo</mat-label>
+                                    <mat-select formControlName="4">
+                                        <mat-option value="text">Texto</mat-option>
+                                        <mat-option value="number">Número</mat-option>
+                                        <mat-option value="date">Fecha</mat-option>
+                                    </mat-select>
+                                </mat-form-field>
+                            </div>
+                            <div class="col-md-6">
+                                <mat-form-field appearance="outline" class="w-100">
+                                    <mat-label>Descripción</mat-label>
+                                    <input matInput type="text" formControlName="2">
+                                </mat-form-field>
+                            </div>
+                            <div class="col-12 text-end">
+                                <button mat-button type="button" class="btn btn-danger btn-sm" (click)="removeGroup(i)">
+                                    <mat-icon>delete</mat-icon> Eliminar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+
+    </div>
+
+    <button mat-fab color="primary" class="fab-button" (click)="addGroup()" title="Añadir campo">
+        <mat-icon>add</mat-icon>
+    </button>
+
+    <mat-dialog-actions align="end">
+        <button mat-button mat-dialog-close>Cancelar</button>
+        <div class="button-group">  
+            <button mat-button class="btn btn-success" [disabled]="isSubmitting" (click)="onSubmit()">
+                <span *ngIf="isSubmitting" class="spinner-border spinner-border-sm me-2" role="status"></span>
+                Guardar
+            </button>            
+        </div>
+    </mat-dialog-actions>
+</div>

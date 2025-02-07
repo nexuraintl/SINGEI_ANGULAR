@@ -68,14 +68,7 @@
     max-width: 9.2rem;
   }
 
-  .content {
-    display: flex;
-    justify-content: space-around;
-    width: 100%;
-    max-width: 700px;
-    margin-bottom: 3rem;
-  }
-
+  
   .content h1 {
     margin-top: 1.75rem;
   }
@@ -170,14 +163,32 @@
 </style>
 
 <app-header></app-header>
-<main class="main">
-  <div class="content">
-    <div class="left-side">
-      <h1>Modulo de reportes , {{ title }}</h1>
-      <p>Bienvenido a los reportes del SINGEI! 🎉</p>
-      <app-lista-tareas></app-lista-tareas>
+<div class="container-fluid">  
+  <div class="row">
+    <div class="col-md-3">  
+      <navbar-gfile class="sidebar"></navbar-gfile>
+    </div>
+    <div class="col-md-9">  
+      <div class="row">
+        <div class="col-12">  
+          <div class="header-content">
+            <h2 class="title-section">Modulo de reportes, {{ title }}</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12">  
+          <main class="main-content">
+            <div class="content">
+              <div>
+                <p>Reporte de tablas parametricas </p>
+              </div>
+            </div>
+            <app-lista-tareas></app-lista-tareas>
+          </main>
+        </div>
+      </div>
     </div>
   </div>
-</main>
-
+</div>
 
