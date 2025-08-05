@@ -1,5 +1,5 @@
 {
-  "name": "gestion-de-tarea",
+  "name": "angular-app",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build --base-href /angular-app/ --configuration production",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:gestion-de-tarea": "node dist/gestion-de-tarea/server/server.mjs"
+    "serve:ssr:angular-app": "node dist/angular-app/server/server.mjs"
   },
   "private": true,
   "dependencies": {

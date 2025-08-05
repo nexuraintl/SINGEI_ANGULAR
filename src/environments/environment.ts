@@ -1,5 +1,5 @@
 export const environment = {
     production: false,
-    apiUrl: 'http://cameronexura.test/loader.php'
+    apiUrl: 'https://preproduccion-singei.nexura.com/loader.php'
   };
   
